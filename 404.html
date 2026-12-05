@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Page Not Found | Your Name</title>
+  <meta name="description" content="The requested page could not be found.">
+  <script>
+    try { if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span>Your Name</a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="index.html#works">Works</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch to light theme">
+      <span class="dot" aria-hidden="true"></span><span id="theme-label">Dark</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="orbit" tabindex="0" role="button" aria-label="Interactive planet: drag to spin, click to boost">
+        <div class="system">
+          <i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i><i class="core"></i>
+        </div>
+      </div>
+      <p class="label">Error / 404</p>
+      <h1>Page not<br>found.</h1>
+      <p class="lead">The page you are looking for doesn't exist, was moved, or drifted out of orbit.</p>
+      <div class="links" style="margin-top: 0;">
+        <a class="button cta" href="index.html"><span>Back to home</span> <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="button ghost" href="index.html#works">View works</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><div><span>©</span> <span id="year">2026</span> Your Name</div><a href="index.html">Home ↑</a></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
